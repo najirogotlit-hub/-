@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>โหวตละครคริสต์มาส</title>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light dark;--bg:#e8e8f0;--app:#fff;--soft:#f5f5fb;--card:#fff;--ink:#202040;--sub:#6b6b86;--blue:#5563de;--tint:#eceefe}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#11111b;--app:#1b1b29;--soft:#141420;--card:#232334;--ink:#f0f0fa;--sub:#aaaac4;--tint:#30315a}}
+:root[data-theme=dark]{--bg:#11111b;--app:#1b1b29;--soft:#141420;--card:#232334;--ink:#f0f0fa;--sub:#aaaac4;--tint:#30315a}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html{scroll-behavior:smooth}a:focus:not(:focus-visible),button:focus:not(:focus-visible),dialog:focus{outline:none}
+body{margin:0;padding:10px;background:var(--bg);color:var(--ink);font-family:Prompt,system-ui,sans-serif;line-height:1.5}
+.app{max-width:1060px;margin:auto;background:var(--app);border-radius:22px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr)}
+aside{padding:14px 14px 0}.logo{font-weight:700;font-size:1.2rem}
+nav{display:flex;gap:6px;overflow-x:auto;padding:8px 0}
+nav a{white-space:nowrap;color:var(--sub);text-decoration:none;padding:9px 14px;border-radius:10px;font-size:.9rem}nav a:first-child,nav a:hover{background:var(--tint);color:var(--blue)}
+main{background:var(--soft);padding:14px;min-width:0}
+@media(min-width:800px){.app{grid-template-columns:180px minmax(0,1fr)}aside{padding:22px 16px}nav{flex-direction:column;margin-top:24px}}
+.top{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input{flex:1;min-width:150px;font:inherit;padding:9px 14px;border-radius:10px;border:1px solid #8883;background:var(--card);color:var(--ink)}
+#live{font-size:.8rem;color:var(--sub)}
+.hero{margin-top:12px;border-radius:18px;padding:22px;min-height:180px;color:#fff;background:linear-gradient(115deg,#5563de,#9b6fd6 55%,#e583b4);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.hero h1{margin:4px 0;font-size:1.45rem;line-height:1.3}.hero p{margin:0;font-size:.85rem}.hero svg{flex:none;width:clamp(72px,18vw,130px);height:auto}
+h2{font-size:1.05rem;margin:20px 0 8px}
+.card{background:var(--card);border-radius:16px;padding:14px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:3px;margin-bottom:8px}
+button{font:inherit;border:0;cursor:pointer;touch-action:manipulation;color:inherit;background:var(--tint);border-radius:9px;padding:6px 14px;white-space:nowrap}
+button[aria-pressed=true],.vote,.wide{background:var(--blue);color:#fff}
+.vote.mine{background:#17703f}button:disabled:not(.mine){opacity:.55;cursor:default}
+.list{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
+.row{display:flex;align-items:center;gap:10px}.row[hidden]{display:none}.acts{display:flex;flex-direction:column;gap:6px}
+.tile{flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;padding:0}
+.text{flex:1;min-width:0;text-align:left;background:none;padding:0;white-space:normal}
+.text b{display:block;font-size:.9rem;line-height:1.35}small{color:var(--sub);font-size:.75rem}
+.two{display:grid;gap:0 14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+#chart{display:flex;gap:8px;align-items:flex-end}.col{flex:1;text-align:center;min-width:52px;overflow:hidden}#chart{overflow-x:auto}
+.track{height:120px;display:flex;align-items:flex-end;justify-content:center}.track i{width:14px;height:4px;border-radius:9px;transition:height .3s}
+.voter{display:flex;align-items:center;gap:10px;padding:5px 0}.voter b{width:34px;height:34px;border-radius:50%;background:var(--tint);display:grid;place-items:center}.voter span{flex:1;min-width:0;overflow-wrap:anywhere}.voter small{background:var(--tint);border-radius:20px;padding:2px 10px}
+#voters{max-height:260px;overflow:auto}
+.promo{margin-top:14px;background:linear-gradient(130deg,#5563de22,#e583b433)}.promo input{width:100%;margin-top:8px}
+#msg{min-height:1.5em;margin:6px 0 0;font-weight:600}.wide{margin-top:8px}
+dialog{font-family:inherit;border:0;border-radius:18px;width:min(92vw,420px);background:var(--card);color:var(--ink)}dialog::backdrop{background:#0008}
+:focus-visible{outline:3px solid #ffb020;outline-offset:2px}
+button{min-height:44px;transition:transform .1s,filter .1s,background-color .2s}button:active:not(:disabled){transform:scale(.95);filter:brightness(.9)}@media(hover:hover){button:hover:not(:disabled){filter:brightness(1.08)}}
+.vote{font-weight:600;min-width:96px;border-radius:30px;box-shadow:0 4px 12px #5563de55}.vote.mine{box-shadow:none}.acts button{border-radius:30px}.chips button{border-radius:30px}
+#msg:not(:empty){position:fixed;z-index:20;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));max-width:420px;margin:auto;background:#202040;color:#fff;border-radius:14px;padding:12px 16px;text-align:center;box-shadow:0 8px 24px #0005}
+dialog button{width:100%;margin-top:8px;border-radius:30px}
+@media(max-width:600px){dialog{margin:auto 0 0;width:100%;max-width:100%;border-radius:24px 24px 0 0;padding-bottom:calc(18px + env(safe-area-inset-bottom,0px))}}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}@keyframes pop{50%{transform:scale(1.12)}}@keyframes float{50%{transform:translateY(-8px)}}@keyframes sheet{from{opacity:0;transform:translateY(60px)}}
+.hero,.promo{animation:up .45s ease both}.row{animation:up .4s ease both}.row:nth-child(2){animation-delay:.07s}.row:nth-child(3){animation-delay:.14s}.row:nth-child(4){animation-delay:.21s}
+.vote.mine{animation:pop .35s ease}#art svg{animation:float 3s ease-in-out infinite}.voter:first-child{animation:up .4s ease}dialog[open]{animation:sheet .25s ease}#msg:not(:empty){animation:up .25s ease}.track i{transition:height .6s cubic-bezier(.3,1.5,.5,1)!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+textarea,dialog input,.idea input{width:100%;font:inherit;margin:6px 0 0;padding:10px 12px;border-radius:12px;border:1px solid #8885;background:var(--card);color:var(--ink);flex:none}textarea{min-height:80px}
+.note{background:var(--tint);border-radius:12px;padding:8px 12px;margin-top:6px;overflow-wrap:anywhere;font-size:.85rem}
+</style>
+</head>
+<body>
+<div class="app">
+<aside><div class="logo">Play.vote</div><nav><a href="#home">หน้าหลัก</a><a href="#plays">ละครทั้งหมด</a><a href="#idea">เสนอเรื่อง</a><a href="#score">ผลโหวต</a><a href="#people">คนโหวต</a></nav></aside>
+<main id="home">
+<div class="top"><input id="q" type="search" placeholder="ค้นหาเรื่องหรือตัวละคร" aria-label="ค้นหา"><span id="live" role="status">กำลังเชื่อมต่อ</span></div>
+<section class="hero" aria-live="polite"><div><p id="lead">กำลังโหลดคะแนน…</p><h1 id="title">โหวตละครคริสต์มาส</h1><p id="desc">อ่านเรื่องย่อแล้วเลือกเรื่องที่อยากแสดง</p></div><div id="art"></div></section>
+<div class="card promo"><b>ใส่ชื่อเล่นก่อนโหวต</b><br><small>คนละ 1 เสียง เปลี่ยนใจได้</small><input id="name" maxlength="30" placeholder="ชื่อเล่น" aria-label="ชื่อเล่น"><p id="msg" role="status"></p><button id="retry" class="wide" hidden>เชื่อมต่ออีกครั้ง</button></div>
+<h2 id="plays">ละครทั้งหมด</h2><div class="chips" id="chips"></div>
+<div class="card"><div class="list" id="grid"></div></div>
+<h2 id="idea">เสนอละครเรื่องอื่น</h2><div class="card idea"><input id="it" maxlength="60" placeholder="ชื่อเรื่องที่อยากเสนอ" aria-label="ชื่อเรื่อง"><textarea id="ir" maxlength="400" placeholder="เรื่องย่อและเหตุผลที่น่าเล่น" aria-label="เหตุผล"></textarea><button id="send" class="wide">ส่งข้อเสนอ</button></div>
+<div class="two">
+<div><h2 id="score">คะแนนโหวต</h2><div class="card"><small id="total"></small><div id="chart"></div></div></div>
+<div><h2 id="people">คนที่โหวตแล้ว</h2><div class="card" id="voters"><small>ยังไม่มีข้อมูล</small></div></div>
+</div>
+</main>
+</div>
+<dialog id="info"></dialog>
+<script>
+const P=[
+{id:"paradox",e:'<circle cx="32" cy="32" r="26"/><path d="M32 16v16l11 7"/>',c:"#8b1e2f",t:"The Christmas Paradox",m:"10–15 นาที · 15 คน · ตลก/ประวัติศาสตร์",s:"ครูพานักเรียนย้อนเวลาหาที่มาของคริสต์มาส ตอนจบพบว่าครูคือนักบุญนิโคลัส",h:"ได้ความรู้ มีหักมุม ใช้คนเยอะ ชุดและฉากหลายยุค",r:["ผู้บรรยาย","ครูนิค / นักบุญนิโคลัส (คนเดียวกัน)","หัวหน้าห้อง","นักเรียน 5 สาย: สงสัย ฮา กิน คอนเทนต์ เรียนเก่ง","ลุงมาร์คัส, ป้าจูเลีย","จักรพรรดิออเรเลียน","เจ้าหน้าที่พิวริตัน","เจ้าชายอัลเบิร์ต, ราชินีวิกตอเรีย","ชาร์ลส์ ดิกเกนส์"]},
+{id:"boot",e:'<path d="M18 6h20v30l16 8q6 3 4 12H18z"/><path d="M18 16h20M18 48h40"/>',c:"#1f5f8b",t:"ภารกิจพิชิตรองเท้าบูท",m:"8–10 นาที · 8 คน · ตลก/ผจญภัย",s:"ซินกับเจ้าชายฝ่าเขาวงกตหิมะ ตามรองเท้าบูทที่เอลฟ์ขโมยไป",h:"แอ็กชันเยอะ นางเอกเก่ง ในไฟล์เป็นโครงเรื่องและตัวอย่างมุก ยังไม่ใช่บทเต็ม",r:["ซิน","เจ้าชายแห่งขั้วโลกเหนือ","องครักษ์","แม่เลี้ยง","พริสซิลล่า","เอลฟ์จอมซน","แก๊งเอลฟ์ 2 คน"]},
+{id:"snow",e:'<circle cx="32" cy="32" r="26"/><path d="M22 22h1M41 24h1M30 36h1M43 42h1M22 44h1" stroke-width="7"/>',c:"#17603f",t:"สโนว์ไวท์ กับ เจ้าชายซานต้าวันอังคาร",m:"ประมาณ 8 นาที · 8 คน · ตลก/เทพนิยาย",s:"ราชินีขี้อิจฉาวางยาคุกกี้ให้สโนว์ไวท์ แต่เจ้าชายซานต้ากินแทน สุดท้ายทุกคนคืนดีกัน",h:"มุกโต้ตอบเยอะ ฉากน้อย เพิ่มเอลฟ์ได้",r:["ผู้บรรยาย","ราชินีใจร้าย","กระจกวิเศษ","สโนว์ไวท์","เอลฟ์ 3 คน","เจ้าชายซานต้า"]},
+{id:"sisters",e:'<path d="M6 46q4-10 14-14l18 12q10 4 20 2v8H36L20 42q-4 2-6 12H6z"/>',c:"#6b2d77",t:"The Stepsisters",m:"ประมาณ 8 นาที · 7 คน · ตลก/เต้น",s:"สองพี่น้องแย่งกันเต้นรำกับเจ้าชาย แต่ซินได้นางฟ้าช่วยและเป็นเจ้าของรองเท้า",h:"เด่นเรื่องเต้นและการทะเลาะของสองพี่น้อง ใช้คนน้อยสุด",r:["ผู้บรรยาย","แม่เลี้ยง","อนาสตาเซีย","ดริเซลลา","ซินเดอเรลล่า","เจ้าชาย","นางฟ้าแม่ทูนหัว"]}];
+const $=i=>document.getElementById(i);
+const el=(t,x,c)=>{const n=document.createElement(t);if(x)n.textContent=x;if(c)n.className=c;return n};
+let db,uid,mine,stop,timer,test=()=>true,busy=false,ready=false,votes=[],notes=[],openId,stopN;
+function icon(paths,size){const n=el("span");n.innerHTML=`<svg viewBox="0 0 64 64" width="${size}" height="${size}" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths}</svg>`;return n.firstChild}
+async function post(data){
+ const name=$("name").value.trim();
+ if(!name){$("msg").textContent="พิมพ์ชื่อเล่นก่อนนะ";$("name").scrollIntoView({block:"center"});$("name").focus();return false}
+ if(!db||!uid){$("msg").textContent="ยังไม่ได้เชื่อมต่อ ส่งไม่ได้";return false}
+ try{await db.doc("notes/"+uid+"-"+Date.now()).set({...data,name,at:Date.now()});toast("ส่งแล้ว");return true}
+ catch(e){$("msg").textContent="ส่งไม่สำเร็จ ลองอีกครั้ง หรือขอสิทธิ์จากเจ้าของเว็บ";return false}
+}
+function toast(t){$("msg").textContent=t;setTimeout(()=>{if($("msg").textContent===t)$("msg").textContent=""},2500)}
+function noteView(n){
+ const box=el("div","","note");box.append(el("b",String(n.name).slice(0,30)),el("div",String(n.text)));
+ if(uid&&n.id.startsWith(uid+"-")){const x=el("button","ลบ");x.onclick=()=>db.doc("notes/"+n.id).delete().catch(()=>toast("ลบไม่สำเร็จ"));box.append(x)}
+ return box;
+}
+function renderNotes(){
+ for(const p of P)if(p.more){const n=notes.filter(x=>x.play===p.id).length;p.more.textContent=n?"เพิ่มเติม ("+n+")":"เพิ่มเติม"}
+ const list=$("notes");if(!list)return;
+ const l=notes.filter(x=>x.play===openId);
+ list.replaceChildren(...(l.length?l.map(noteView):[el("small","ยังไม่มีความคิดเห็น")]));
+}
+function info(p){
+ openId=p.id;
+ const d=$("info"),u=el("ul"),x=el("button","ปิด"),nm=el("input"),tx=el("textarea"),go=el("button","ส่งความคิดเห็น","wide"),list=el("div"),err=el("small");
+ p.r.forEach(r=>u.append(el("li",r)));x.onclick=()=>d.close();list.id="notes";
+ nm.placeholder="ชื่อเล่น";nm.maxLength=30;nm.value=$("name").value;nm.oninput=()=>$("name").value=nm.value;
+ tx.placeholder="ความคิดเห็นหรือเหตุผลที่ชอบเรื่องนี้";tx.maxLength=400;
+ go.onclick=async()=>{
+  if(!nm.value.trim()||!tx.value.trim()){err.textContent="ใส่ชื่อเล่นและความคิดเห็นก่อนนะ";return}
+  go.disabled=true;const ok=await post({play:p.id,text:tx.value.trim()});go.disabled=false;
+  err.textContent=ok?"ส่งแล้ว":"ส่งไม่สำเร็จ ลองอีกครั้ง";if(ok)tx.value="";
+ };
+ d.replaceChildren(el("h2",p.t),el("b","เรื่องย่อ"),el("p",p.s),el("small",p.m));
+ if(p.r.length)d.append(el("p","จุดเด่น: "+p.h),el("b","ตัวละคร"),u);
+ d.append(el("h2","ความคิดเห็น"),list,nm,tx,go,err,x);renderNotes();d.showModal();
+}
+$("send").onclick=async()=>{
+ const t=$("it").value.trim(),r=$("ir").value.trim();
+ if(!t||!r){toast("ใส่ชื่อเรื่องและเหตุผลก่อนนะ");return}
+ $("send").disabled=true;if(await post({play:"idea",title:t,text:r})){$("it").value="";$("ir").value=""}$("send").disabled=false;
+};
+function addPlay(p){
+ const row=el("div","","row"),tile=el("button","","tile"),text=el("button","","text");
+ tile.style.background=p.c;tile.append(icon(p.e,30));tile.setAttribute("aria-label","อ่าน "+p.t);
+ p.count=el("small","– เสียง");text.append(el("b",p.t),el("small",p.m),el("br"),p.count);
+ tile.onclick=text.onclick=()=>info(p);
+ p.btn=el("button","โหวต","vote");p.btn.disabled=true;p.btn.onclick=()=>vote(p);
+ const more=el("button","เพิ่มเติม"),acts=el("div","","acts");more.setAttribute("aria-label","ดูเรื่องย่อ "+p.t);more.onclick=()=>info(p);p.more=more;acts.append(p.btn,more);row.append(tile,text,acts);p.row=row;$("grid").append(row);
+ const col=el("div","","col"),track=el("div","","track");p.fill=el("i");p.fill.style.background=p.c;p.num=el("b","0");
+ p.col=col;track.append(p.fill);col.append(p.num,track,el("small",{paradox:"Paradox",boot:"รองเท้าบูท",snow:"สโนว์ไวท์",sisters:"Stepsisters"}[p.id]||p.t.slice(0,14)));$("chart").append(col);
+}
+P.forEach(addPlay);
+function syncIdeas(){
+ const ideas=notes.filter(n=>n.play==="idea");
+ for(let i=P.length-1;i>=0;i--)if(P[i].idea&&!ideas.some(n=>"x-"+n.id===P[i].id)){P[i].row.remove();P[i].col.remove();P.splice(i,1)}
+ for(const n of [...ideas].reverse())if(!P.some(p=>p.id==="x-"+n.id)){
+  const p={idea:true,id:"x-"+n.id,c:"#b4572e",e:'<path d="M32 8l7 16 17 2-13 12 4 18-15-9-15 9 4-18L8 26l17-2z"/>',t:String(n.title).slice(0,60),s:String(n.text),m:"เสนอโดย "+String(n.name).slice(0,30),h:"",r:[]};
+  P.push(p);addPlay(p);
+  if(uid&&n.id.startsWith(uid+"-")){const x=el("button","ลบ");x.onclick=()=>db.doc("notes/"+n.id).delete().catch(()=>toast("ลบไม่สำเร็จ"));p.more.parentNode.append(x)}
+ }
+ filter();
+}
+function filter(){const q=$("q").value.trim().toLowerCase();P.forEach(p=>p.row.hidden=!(test(p)&&[p.t,p.s,...p.r].join(" ").toLowerCase().includes(q)))}
+$("q").oninput=filter;
+[["ทั้งหมด",()=>true],["ตลก",p=>p.m.includes("ตลก")],["เต้นเด่น",p=>p.id==="sisters"],["ประวัติศาสตร์",p=>p.id==="paradox"],["ไม่เกิน 8 คน",p=>!p.idea&&p.id!=="paradox"]].forEach(([label,fn],i)=>{
+ const b=el("button",label);b.setAttribute("aria-pressed",!i);
+ b.onclick=()=>{[...$("chips").children].forEach(c=>c.setAttribute("aria-pressed",c===b));test=fn;filter()};$("chips").append(b);
+});
+async function vote(p){
+ const name=$("name").value.trim();
+ if(!name){$("msg").textContent="พิมพ์ชื่อเล่นก่อนนะ";$("name").scrollIntoView({block:"center"});$("name").focus();return}
+ busy=true;draw();$("msg").textContent="กำลังบันทึก…";
+ try{await db.doc("votes/"+uid).set({play:p.id,name,at:Date.now()});$("msg").textContent="บันทึกโหวตแล้ว";setTimeout(()=>{if($("msg").textContent==="บันทึกโหวตแล้ว")$("msg").textContent=""},2500)}
+ catch(e){$("msg").textContent="โหวตไม่สำเร็จ ลองอีกครั้ง หรือขอสิทธิ์โหวตจากเจ้าของเว็บ"}
+ busy=false;draw();
+}
+function draw(){
+ if(!ready)return;
+ const good=votes.filter(v=>P.some(p=>p.id===v.play)),total=good.length;
+ for(const p of P){
+  const l=good.filter(v=>v.play===p.id);p.n=l.length;p.last=Math.max(0,...l.map(v=>+v.at||0));
+  p.count.textContent=p.n+" เสียง";p.num.textContent=p.n;p.fill.style.height=(total?Math.max(4,p.n/total*120):4)+"px";
+  const m=mine===p.id;p.btn.textContent=m?"เลือกแล้ว":"โหวต";p.btn.classList.toggle("mine",m);p.btn.disabled=busy||m;
+ }
+ $("total").textContent="โหวตแล้วทั้งหมด "+total+" คน";
+ $("voters").replaceChildren(...[...good].sort((a,b)=>b.at-a.at).map(v=>{
+  const r=el("div","","voter"),name=String(v.name).slice(0,30);
+  r.append(el("b",Array.from(name)[0]||"?"),el("span",name),el("small",P.find(p=>p.id===v.play).t));return r}));
+ if(!total){$("voters").append(el("small","ยังไม่มีใครโหวต"));$("lead").textContent="ยังไม่มีใครโหวต มาเป็นคนแรกกัน";$("title").textContent="โหวตละครคริสต์มาส";$("desc").textContent="อ่านเรื่องย่อแล้วเลือกเรื่องที่อยากแสดง";$("art").replaceChildren();return}
+ const r=[...P].sort((a,b)=>b.n-a.n||a.last-b.last),w=r[0];
+ $("lead").textContent="เรื่องที่ควรได้แสดงตอนนี้ ("+w.n+" จาก "+total+" เสียง)";$("title").textContent=w.t;
+ $("desc").textContent=w.s+(r[1].n===w.n?" (คะแนนเสมอ เลือกเรื่องที่ได้คะแนนชุดปัจจุบันครบก่อน)":"");
+ $("art").replaceChildren(icon(w.e,130));
+}
+// ====== ตั้งค่า: วางลิงก์ Firebase Realtime Database ตรงนี้ ======
+const OK=u=>/^https:\/\/[a-z0-9-]+(\.[a-z0-9-]+)*\.(firebasedatabase\.app|firebaseio\.com)\/?$/i.test(u||"");
+const FIXED="PASTE_YOUR_FIREBASE_DATABASE_URL_HERE";
+const PARAM=new URLSearchParams(location.search).get("db")||"";
+const DB_URL=OK(PARAM)?PARAM:FIXED;
+function showSetup(){
+ if($("setup"))return;
+ const c=el("div","","card promo");c.id="setup";
+ const inp=el("input");inp.placeholder="วางลิงก์ Firebase ที่นี่";inp.setAttribute("aria-label","ลิงก์ Firebase");
+ const go=el("button","สร้างลิงก์สำหรับแชร์","wide"),out=el("input"),cp=el("button","คัดลอกลิงก์","wide"),err=el("small");
+ out.readOnly=true;out.hidden=cp.hidden=true;
+ go.onclick=()=>{
+  const u=inp.value.trim();
+  if(!OK(u)){err.textContent="ลิงก์ไม่ถูกต้อง ต้องขึ้นต้น https:// และลงท้าย firebasedatabase.app";return}
+  err.textContent="เสร็จแล้ว คัดลอกลิงก์นี้ไปแชร์ และเปิดลิงก์นี้เองเพื่อใช้งาน";
+  out.value=location.origin+location.pathname+"?db="+encodeURIComponent(u.replace(/\/+$/,""));
+  out.hidden=cp.hidden=false;
+ };
+ cp.onclick=async()=>{try{await navigator.clipboard.writeText(out.value);toast("คัดลอกแล้ว")}catch(e){out.select()}};
+ c.append(el("b","ตั้งค่าครั้งแรก (เจ้าของเว็บ)"),el("br"),el("small","วางลิงก์ Firebase แล้วกดสร้างลิงก์ ลิงก์ที่ได้คือลิงก์ที่ส่งให้คนโหวต"),inp,go,err,out,cp);
+ $("plays").before(c);
+}
+// ===============================================================
+const BASE=DB_URL.replace(/\/+$/,"");
+const watchers=new Set();
+function refreshAll(){watchers.forEach(w=>w.run())}
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)refreshAll()});
+const store={
+ collection(name){return{onSnapshot(cb,err){
+  const w={run:async()=>{
+   if(document.hidden)return;
+   try{const r=await fetch(BASE+"/"+name+".json",{cache:"no-store"});if(!r.ok)throw new Error(r.status);
+    const o=(await r.json())||{};
+    cb({metadata:{fromCache:false},docs:Object.entries(o).filter(([,v])=>v&&typeof v==="object").map(([id,v])=>({id,data:()=>v}))});
+   }catch(e){err&&err(e)}
+  }};
+  w.run();w.t=setInterval(w.run,4000);watchers.add(w);
+  return()=>{clearInterval(w.t);watchers.delete(w)};
+ }}},
+ doc(path){const u=BASE+"/"+path+".json";return{
+  async set(d){const r=await fetch(u,{method:"PUT",body:JSON.stringify(d)});if(!r.ok)throw new Error(r.status);refreshAll()},
+  async delete(){const r=await fetch(u,{method:"DELETE"});if(!r.ok)throw new Error(r.status);refreshAll()}
+ }}
+};
+function getUid(){
+ const mk=()=>"u"+Math.random().toString(36).slice(2,10)+Date.now().toString(36);
+ try{let u=localStorage.getItem("playvote-uid");if(!u){u=mk();localStorage.setItem("playvote-uid",u)}return u}catch(e){return mk()}
+}
+function fail(m){$("live").textContent="ขาดการเชื่อมต่อ";$("msg").textContent=(typeof m==="string"&&m)||"โหลดคะแนนไม่ได้ ลองกดเชื่อมต่ออีกครั้ง";$("retry").hidden=false}
+async function connect(){
+ $("retry").hidden=true;$("msg").textContent="";clearTimeout(timer);
+ if(!OK(DB_URL)){showSetup();$("live").textContent="รอตั้งค่า";return}
+ timer=setTimeout(fail,10000);
+ try{
+  db=store;uid=getUid();
+  if(stop)stop();
+  if(stopN)stopN();
+  stopN=db.collection("notes").onSnapshot(snap=>{
+   notes=snap.docs.map(d=>({...d.data(),id:d.id})).sort((a,b)=>b.at-a.at);
+   syncIdeas();renderNotes();draw();
+  },()=>fail());
+  stop=db.collection("votes").onSnapshot(snap=>{
+   clearTimeout(timer);ready=true;$("retry").hidden=true;$("msg").textContent="";
+   $("live").textContent="สด (อัปเดตอัตโนมัติ)";
+   votes=snap.docs.map(d=>({id:d.id,...d.data()}));
+   const me=snap.docs.find(d=>d.id===uid);
+   mine=me?me.data().play:null;
+   if(me&&!$("name").value&&document.activeElement!==$("name"))$("name").value=me.data().name||"";
+   draw();
+  },()=>{clearTimeout(timer);fail()});
+ }catch(e){clearTimeout(timer);fail()}
+}
+$("retry").onclick=connect;connect();
+</script>
+</body>
+</html>
