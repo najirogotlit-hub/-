@@ -1,0 +1,28 @@
+{
+  "rules": {
+    "votes": {
+      ".read": true,
+      "$uid": {
+        ".write": true,
+        ".validate": "newData.hasChildren(['play','name','at'])",
+        "play": {".validate": "newData.isString() && newData.val().length <= 80"},
+        "name": {".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 30"},
+        "at": {".validate": "newData.isNumber()"},
+        "$other": {".validate": false}
+      }
+    },
+    "notes": {
+      ".read": true,
+      "$id": {
+        ".write": true,
+        ".validate": "newData.hasChildren(['play','name','text','at'])",
+        "play": {".validate": "newData.isString() && newData.val().length <= 80"},
+        "name": {".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 30"},
+        "text": {".validate": "newData.isString() && newData.val().length <= 400"},
+        "title": {".validate": "newData.isString() && newData.val().length <= 60"},
+        "at": {".validate": "newData.isNumber()"},
+        "$other": {".validate": false}
+      }
+    }
+  }
+}
